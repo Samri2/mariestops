@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174" height="174" viewBox="0 0 174 174">
+    <defs>
+        <filter id="54rja54u7a" width="240%" height="240%" x="-70%" y="-67.8%" filterUnits="objectBoundingBox">
+            <feMorphology in="SourceAlpha" operator="dilate" radius="2" result="shadowSpreadOuter1"/>
+            <feOffset dy="2" in="shadowSpreadOuter1" result="shadowOffsetOuter1"/>
+            <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="20"/>
+            <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"/>
+            <feColorMatrix in="shadowBlurOuter1" result="shadowMatrixOuter1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.03 0"/>
+            <feMorphology in="SourceAlpha" operator="dilate" radius="2" result="shadowSpreadOuter2"/>
+            <feOffset dy="2" in="shadowSpreadOuter2" result="shadowOffsetOuter2"/>
+            <feGaussianBlur in="shadowOffsetOuter2" result="shadowBlurOuter2" stdDeviation="5"/>
+            <feComposite in="shadowBlurOuter2" in2="SourceAlpha" operator="out" result="shadowBlurOuter2"/>
+            <feColorMatrix in="shadowBlurOuter2" result="shadowMatrixOuter2" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.07 0"/>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"/>
+                <feMergeNode in="shadowMatrixOuter2"/>
+            </feMerge>
+        </filter>
+        <circle id="d3asvq4qtb" cx="45" cy="45" r="45"/>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <g>
+            <g>
+                <g>
+                    <g>
+                        <g transform="translate(-241 -7343) translate(0 7137) translate(204 191) translate(79 55)">
+                            <use fill="#000" filter="url(#54rja54u7a)" xlink:href="#d3asvq4qtb"/>
+                            <use fill="#FFF" stroke="#0094DF" stroke-width="4" xlink:href="#d3asvq4qtb"/>
+                        </g>
+                        <g>
+                            <path fill="#FECF22" d="M13.994 31.907V27.005c.003-.034.006-.068.006-.104l-.003-.07c-.003-.047-.01-.09-.019-.137-.033-.163-.108-.313-.214-.436l-.013-.016c-.18-.203-.442-.333-.733-.333-.039 0-.077.003-.115.008H7.897c-.26-.02-.488-.143-.651-.328l-.069-.087c-.09-.129-.152-.281-.172-.447V7.959c.021-.199.102-.38.223-.525l.068-.075c.156-.153.36-.254.588-.278h5.073c.02.002.037.005.057.005.504 0 .92-.385.975-.883l.003-.077.002-.003V.967L13.99.922c-.001-.046-.008-.092-.016-.136-.036-.164-.111-.314-.217-.438l-.01-.015c-.176-.195-.42-.32-.695-.33L13.049 0H.957C.698.008.468.114.296.282l-.07.073C.112.495.034.668.01.855.006.876.006.898.004.919L0 .923V32.06l.001.002c.01.192.075.371.18.52l.069.086c.179.205.438.333.73.333h12.034l.007-.009c.03 0 .059-.002.088-.004.462-.043.835-.412.885-.878.003-.037.006-.072.006-.111 0-.023-.001-.047-.003-.07 0-.007-.001-.014-.003-.02" transform="translate(-241 -7343) translate(0 7137) translate(204 191) translate(79 55) translate(22 24)"/>
+                            <path fill="#009EE2" d="M48.805 1.018c-.001-.016-.001-.03-.004-.045-.003-.045-.01-.09-.017-.133-.035-.165-.11-.314-.215-.436l-.012-.016c-.181-.202-.443-.329-.734-.329h-30.51c-.266 0-.507.105-.683.28l-.07.074c-.135.16-.218.365-.226.588l-.001.002v5.129c.004.202.07.388.179.544l.07.085c.171.192.417.315.693.328l.001.003h23.679c.238.032.448.148.6.32l.013.016c.106.123.182.272.215.435.006.02.007.04.01.06v17.048c-.072.446-.44.792-.897.826H32.356l-.007.003c-.236.006-.45.095-.617.241l-.005.002-.025.025-.01.008-.015.019-.045.045-5.12 5.135-1.394 1.397-.155.156c-.149.12-.335.196-.538.21h-.134c-.266-.015-.505-.138-.67-.326l-.068-.086c-.088-.12-.148-.264-.17-.417v-5.417l.002-.03-.002-.048v-.024l-.019-.134c-.035-.163-.111-.31-.217-.435l-.014-.014c-.164-.186-.398-.309-.66-.327l-.003-.002h-.024l-.046-.002-.047.002h-5.041v.002c-.251.012-.476.115-.645.278l-.07.073c-.127.154-.208.347-.224.56l-.003.004V49.04l.001.008c.006.2.072.383.18.537l.069.085c.18.204.44.331.732.331.24 0 .46-.086.63-.231l.005.002.043-.043.012-.013.034-.032.03-.03 16.196-16.244.268-.27.05-.05c.16-.15.374-.245.607-.259h12.63l.003-.002c.489-.02.886-.395.938-.876.003-.024.003-.046.003-.069l.004-.003V1.018z" transform="translate(-241 -7343) translate(0 7137) translate(204 191) translate(79 55) translate(22 24)"/>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

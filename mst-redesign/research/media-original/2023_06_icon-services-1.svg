@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174" height="174" viewBox="0 0 174 174">
+  <defs>
+    <filter id="8ldi99jufa" width="240%" height="240%" x="-70%" y="-67.8%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="2" result="shadowSpreadOuter1"></feMorphology>
+      <feOffset dy="2" in="shadowSpreadOuter1" result="shadowOffsetOuter1"></feOffset>
+      <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="20"></feGaussianBlur>
+      <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"></feComposite>
+      <feColorMatrix in="shadowBlurOuter1" result="shadowMatrixOuter1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.03 0"></feColorMatrix>
+      <feMorphology in="SourceAlpha" operator="dilate" radius="2" result="shadowSpreadOuter2"></feMorphology>
+      <feOffset dy="2" in="shadowSpreadOuter2" result="shadowOffsetOuter2"></feOffset>
+      <feGaussianBlur in="shadowOffsetOuter2" result="shadowBlurOuter2" stdDeviation="5"></feGaussianBlur>
+      <feComposite in="shadowBlurOuter2" in2="SourceAlpha" operator="out" result="shadowBlurOuter2"></feComposite>
+      <feColorMatrix in="shadowBlurOuter2" result="shadowMatrixOuter2" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.07 0"></feColorMatrix>
+      <feMerge>
+        <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+        <feMergeNode in="shadowMatrixOuter2"></feMergeNode>
+      </feMerge>
+    </filter>
+    <circle id="trkcohdp3b" cx="45" cy="45" r="45"></circle>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <g>
+      <g>
+        <g>
+          <g>
+            <g transform="translate(-241 -7936) translate(0 7730) translate(204 191) translate(79 55)">
+              <use fill="#000" filter="url(#8ldi99jufa)" xlink:href="#trkcohdp3b"></use>
+              <use fill="#FFF" stroke="#E50062" stroke-width="4" xlink:href="#trkcohdp3b"></use>
+            </g>
+            <g>
+              <path fill="#F3ACC0" d="M19.373 18.454h6.58c.543 0 .986-.435.986-.98V.982c0-.543-.443-.98-.985-.98h-6.58c-.547 0-.99.437-.99.98v16.494c0 .544.443.979.99.979" transform="translate(-241 -7936) translate(0 7730) translate(204 191) translate(79 55) translate(22 19)"></path>
+              <path fill="#85CDF2" d="M44.342 21.112H.987c-.547 0-.987.437-.987.981v6.533c0 .262.106.509.287.69.182.187.438.29.7.29h43.355c.54 0 .984-.44.984-.98v-6.533c0-.262-.103-.51-.287-.696-.188-.182-.437-.285-.697-.285" transform="translate(-241 -7936) translate(0 7730) translate(204 191) translate(79 55) translate(22 19)"></path>
+              <path fill="#DF006C" d="M25.954 32.237h-6.58c-.547 0-.99.435-.99.977V49.71c0 .542.443.978.99.978h6.58c.542 0 .985-.436.985-.978V33.214c0-.542-.443-.977-.985-.977" transform="translate(-241 -7936) translate(0 7730) translate(204 191) translate(79 55) translate(22 19)"></path>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Design system (Design proposal)</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="../concept/concept.css">
+<style>
+  body{padding-bottom:0}
+  .ds{max-width:64rem;margin:0 auto;padding:var(--s-6) var(--s-4) var(--s-8)}
+  .ds section{margin-top:var(--s-8)}
+  .ds h2{margin-bottom:var(--s-4)}
+  .ds h3{font-size:var(--step-1);margin:var(--s-5) 0 var(--s-2)}
+  .sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:var(--s-3);max-width:none}
+  .sw li{border:1px solid var(--wash-2);border-radius:var(--radius);overflow:hidden;font-size:var(--step--1)}
+  .sw b{display:block;height:3.5rem}
+  .sw span{display:block;padding:var(--s-2) var(--s-3);color:var(--ink)}
+  .tablewrap{overflow-x:auto}
+  table{border-collapse:collapse;width:100%;font-size:var(--step--1)}
+  th,td{text-align:left;padding:var(--s-2) var(--s-3);border-bottom:1px solid var(--wash-2)}
+  .pass{color:#1f6a30;font-weight:700}.fail{color:#a12121;font-weight:700}
+  .row{display:flex;flex-wrap:wrap;gap:var(--s-3);align-items:center}
+  .scale p{margin:var(--s-2) 0}
+  .space i{display:inline-block;background:var(--cyan);height:1rem;vertical-align:middle;margin-right:var(--s-3)}
+  .field{display:grid;gap:var(--s-2);max-width:26rem;margin-bottom:var(--s-4)}
+  .field label{font-weight:600;color:var(--blue)}
+  .field .hint{font-size:var(--step--1);color:var(--ink-2)}
+  .input{min-height:var(--tap);padding:var(--s-2) var(--s-3);border:2px solid var(--field-border);border-radius:var(--radius);background:#fff;font:400 var(--step-0) var(--font-body);color:var(--ink);width:100%}
+  textarea.input{min-height:7rem}
+  .input:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-color:var(--blue)}
+  .input[aria-invalid="true"]{border-color:#a12121}
+  .err{color:#a12121;font-size:var(--step--1);font-weight:600}
+  .input:disabled{background:var(--wash);border-color:#767676;color:var(--ink-2)}
+  .card{background:var(--wash);border-radius:var(--radius);overflow:hidden;max-width:22rem}
+  .card .tilet{height:12px}
+  .card div.in{padding:var(--s-5)}
+  .card h3{margin-top:0}
+  .card p{margin:var(--s-2) 0 var(--s-4);color:var(--ink-2)}
+  .tag-am{font-size:var(--step-2);font-weight:700;color:var(--blue)}
+</style>
+</head>
+<body>
+<div class="proposal">Design proposal</div>
+<main class="ds" id="main">
+  <h1>Design system: Marie Stopes Ethiopia</h1>
+  <p class="lede">World: the netela, white cotton with a woven tilet border. Tokens live in <a href="tokens.css">tokens.css</a>; the rules are in <a href="../DESIGN.md">DESIGN.md</a>.</p>
+
+  <section>
+    <h2>Color</h2>
+    <ul class="sw">
+      <li><b style="background:#FAFCFE;border-bottom:1px solid #D6E7F7"></b><span>ground #FAFCFE</span></li>
+      <li><b style="background:#EBF3FB"></b><span>wash #EBF3FB</span></li>
+      <li><b style="background:#D6E7F7"></b><span>wash-2 #D6E7F7</span></li>
+      <li><b style="background:#283573"></b><span>blue #283573</span></li>
+      <li><b style="background:#1D2757"></b><span>blue-deep #1D2757</span></li>
+      <li><b style="background:#009DE0"></b><span>cyan #009DE0 (fill and thread only)</span></li>
+      <li><b style="background:#00679A"></b><span>cyan-text #00679A</span></li>
+      <li><b style="background:#BF006A"></b><span>magenta #BF006A</span></li>
+      <li><b style="background:#1A1A1A"></b><span>ink #1A1A1A</span></li>
+      <li><b style="background:#4A4A4A"></b><span>ink-2 #4A4A4A</span></li>
+    </ul>
+    <h3>Contrast (computed WCAG ratios)</h3>
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Contrast table"><table>
+      <thead><tr><th>Foreground</th><th>Background</th><th>Ratio</th><th>Use</th><th>AA</th></tr></thead>
+      <tbody>
+        <tr><td>ink</td><td>ground</td><td>16.92</td><td>Body text</td><td class="pass">pass</td></tr>
+        <tr><td>ink-2</td><td>ground</td><td>8.62</td><td>Secondary text</td><td class="pass">pass</td></tr>
+        <tr><td>blue</td><td>ground</td><td>11.06</td><td>Headings, links, outline buttons</td><td class="pass">pass</td></tr>
+        <tr><td>blue</td><td>wash</td><td>10.15</td><td>Text on pale panels</td><td class="pass">pass</td></tr>
+        <tr><td>white</td><td>blue</td><td>11.37</td><td>Primary button label</td><td class="pass">pass</td></tr>
+        <tr><td>white</td><td>blue-deep</td><td>14.19</td><td>Footer text</td><td class="pass">pass</td></tr>
+        <tr><td>wash-2</td><td>blue</td><td>9.01</td><td>Footer links</td><td class="pass">pass</td></tr>
+        <tr><td>cyan-text</td><td>ground</td><td>5.99</td><td>Inline links</td><td class="pass">pass</td></tr>
+        <tr><td>magenta</td><td>ground</td><td>5.96</td><td>Small accents (text-safe)</td><td class="pass">pass</td></tr>
+        <tr><td>field-border #595959</td><td>ground</td><td>6.81</td><td>Form control border (needs 3:1)</td><td class="pass">pass</td></tr>
+        <tr><td>cyan #009DE0</td><td>ground</td><td>2.96</td><td>Thread only, never text</td><td class="fail">fails as text</td></tr>
+        <tr><td>white</td><td>cyan</td><td>3.04</td><td>Not used for labels</td><td class="fail">fails as text</td></tr>
+        <tr><td>ink</td><td>cyan</td><td>5.72</td><td>Only text-on-cyan pairing allowed</td><td class="pass">pass</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Type</h2>
+    <p>Latin: Atkinson Hyperlegible Next (400, 600, 700), OFL, self-hosted. Amharic: Noto Sans Ethiopic (400, 700), OFL, Ethiopic block only, loaded only when a page contains Amharic.</p>
+    <div class="scale">
+      <p style="font:700 var(--step-4)/1.2 var(--font-body);color:var(--blue)">Step 4, page title (32 to 52px)</p>
+      <p style="font:700 var(--step-3)/1.2 var(--font-body);color:var(--blue)">Step 3, section title (28 to 40px)</p>
+      <p style="font:600 var(--step-2)/1.3 var(--font-body);color:var(--blue)">Step 2, sub-title (24 to 30px)</p>
+      <p style="font:600 var(--step-1)/1.4 var(--font-body)">Step 1, lead and list labels (21px)</p>
+      <p>Step 0, body text (18px, line height 1.6, measure 66 characters). Plain words, nothing pressing.</p>
+      <p style="font-size:var(--step--1);color:var(--ink-2)">Step -1, dates and notes (14px, never smaller)</p>
+    </div>
+    <h3>Amharic glyph check</h3>
+    <p class="tag-am" lang="am">ሀ ለ ሐ መ ሠ ረ ሰ ሸ ቀ በ</p>
+    <p class="note">Syllable characters only, to prove the font renders. It is not translated text. [PLACEHOLDER: approved Amharic translation for any page the organization wants in Amharic]</p>
+  </section>
+
+  <section>
+    <h2>Spacing</h2>
+    <p class="space"><i style="width:.25rem"></i>s-1 4px<br><i style="width:.5rem"></i>s-2 8px<br><i style="width:.75rem"></i>s-3 12px<br><i style="width:1rem"></i>s-4 16px<br><i style="width:1.5rem"></i>s-5 24px<br><i style="width:2rem"></i>s-6 32px<br><i style="width:3rem"></i>s-7 48px<br><i style="width:4rem"></i>s-8 64px<br><i style="width:6rem"></i>s-9 96px</p>
+  </section>
+
+  <section>
+    <h2>Buttons</h2>
+    <p>Minimum height 48px. Sentence case. Focus ring is a 3px outline, white on dark grounds.</p>
+    <div class="row">
+      <a class="btn btn-primary" href="#">Primary</a>
+      <a class="btn btn-outline" href="#">Outline</a>
+      <a class="btn btn-quiet" href="#">Quiet</a>
+      <a class="btn btn-primary" aria-disabled="true" href="#">Disabled</a>
+    </div>
+    <div class="row" style="background:var(--blue);padding:var(--s-4);margin-top:var(--s-3);border-radius:var(--radius)">
+      <a class="btn btn-light" href="#">On dark</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Card</h2>
+    <p>Used for contact options and clinic summaries. A pale panel with a tilet edge. No nesting.</p>
+    <div class="card"><div class="tilet" aria-hidden="true"></div><div class="in"><h3>Book an appointment</h3><p>Sample card title and body for layout only.</p><a class="btn btn-primary" href="#">Book now</a></div></div>
+  </section>
+
+  <section>
+    <h2>Form fields</h2>
+    <p class="note">Form submission is disabled in this demo.</p>
+    <form onsubmit="return false" style="margin-top:var(--s-4)">
+      <div class="field"><label for="f1">Label above the field</label><input class="input" id="f1" type="text"><span class="hint">Hint text sits under the field.</span></div>
+      <div class="field"><label for="f2">Field with an error</label><input class="input" id="f2" type="text" aria-invalid="true" aria-describedby="e2"><span class="err" id="e2">Error text names the problem and how to fix it.</span></div>
+      <div class="field"><label for="f3">Disabled field</label><input class="input" id="f3" type="text" disabled></div>
+      <div class="field"><label for="f4">Message</label><textarea class="input" id="f4"></textarea></div>
+      <button class="btn btn-primary" type="submit" aria-disabled="true">Send (disabled)</button>
+    </form>
+  </section>
+</main>
+</body>
+</html>

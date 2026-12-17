@@ -1,0 +1,59 @@
+<context>
+I'm proposing a redesign of https://mariestopes.org.et/ (WordPress), a sexual and reproductive health provider in Ethiopia. I have no admin access, so the result is a local demo only, shown to the organization as a proposal.
+</context>
+
+<task>
+Redesign the look and layout of every page while keeping the site's pages, menu structure, page addresses, logo, brand colors and existing content.
+</task>
+
+<constraints>
+- Keep all existing text word for word, including medical text. NEVER invent or rewrite medical information, phone numbers, addresses, statistics or testimonials. Mark anything missing as [PLACEHOLDER: what is needed].
+- Access the live site with read-only GET requests at a gentle rate. No logins, form submissions or probing of admin or private endpoints.
+- The demo runs on localhost only. Never deploy, tunnel or publish it. Show a "Design proposal" label on every page and set noindex.
+- Remove analytics, tracking and third-party embeds. Disable form submission. Self-host all fonts and assets.
+- Use free software only: Kadence free theme plus a child theme. Do not depend on Kadence Pro features.
+- Put all files in ./mst-redesign/ and change nothing outside it.
+</constraints>
+
+<phase_1_research>
+1. List every page and post using the XML sitemap, the menus and the public WordPress REST API (/wp-json/wp/v2/). Record URL, title, parent, menu position and language in inventory.csv.
+2. Take full-page screenshots at 1440px and 375px with Playwright, saved to screenshots/before/. Screenshot every page. If there are more than 30 posts, screenshot a representative few.
+3. If the site blocks you or content is incomplete, STOP, tell me exactly what you could not get, and ask me for screenshots or text. Do not fill gaps by guessing.
+4. Audit the design: navigation, hierarchy, readability, contrast, mobile layout, keyboard access, page weight, imagery and visitor privacy. Tie each finding to a screenshot or a measurement.
+</phase_1_research>
+
+<phase_2_proposal>
+Deliver:
+- audit.md
+- a design system: colors sampled from the logo and current CSS (with contrast ratios), type scale, Latin and Amharic fonts (such as Noto Sans Ethiopic, subset and self-hosted), spacing scale, buttons, cards and form fields
+- a plan listing which template each page will use
+- a static HTML homepage concept, screenshotted at both widths
+
+STOP here and wait for my written approval. Do not set up WordPress before then.
+</phase_2_proposal>
+
+<phase_3_build>
+1. Set up WordPress and a database with Docker Compose. Install Kadence and create the child theme.
+2. Import content and media with a repeatable WP-CLI script. Match slugs, parent pages, permalink structure and menus so every path equals the live site's path.
+3. Build reusable templates (child theme files and block patterns) for: header, footer, home, help and advice, services, article and contact. Apply them to all pages. If a page fits none, tell me and use the closest one.
+</phase_3_build>
+
+<design_requirements>@
+- Mobile first. Home page under 500 KB on first load, images in WebP and lazy-loaded below the fold.
+- WCAG 2.2 AA: 4.5:1 text contrast, visible focus states, skip link, full keyboard operation, tap targets at least 44px, correct lang attributes for English and Amharic.
+- Help, contact and clinic finding reachable in one tap from every page.
+- Calm, respectful imagery. No identifiable patients, and nothing that reveals why someone is visiting. Where an existing photo raises a privacy concern, flag it for me.
+</design_requirements>
+
+<done_when>
+- Every path in inventory.csv returns 200 on localhost, checked by a script.
+- Menus match the live structure, and a text comparison shows no lost or altered content.
+- Keyboard, contrast, page weight and Lighthouse mobile checks have been run, with real results reported, including failures.
+- screenshots/after/ matches screenshots/before/ page for page.
+- changes.md shows before and after side by side, with one or two sentences explaining each change, and lists every placeholder.
+- README.md gives the commands to start, rebuild and stop the demo.
+</done_when>
+
+<working_rules>
+Report progress at the end of each phase, based only on commands you actually ran. Ask before deleting anything you did not create. If the same step fails three times, stop and explain.
+</working_rules>

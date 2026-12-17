@@ -1,0 +1,242 @@
+[
+{
+"path": "/",
+"url": "https://mariestopes.org.et/",
+"type": "page"
+},
+{
+"path": "/about/",
+"url": "https://mariestopes.org.et/about/",
+"type": "page"
+},
+{
+"path": "/about/about-marie-stopes-ethiopia/",
+"url": "https://mariestopes.org.et/about/about-marie-stopes-ethiopia/",
+"type": "page"
+},
+{
+"path": "/about/bluestar-clinics/",
+"url": "https://mariestopes.org.et/about/bluestar-clinics/",
+"type": "page"
+},
+{
+"path": "/about/our-centres/",
+"url": "https://mariestopes.org.et/about/our-centres/",
+"type": "page"
+},
+{
+"path": "/about/our-commitment-to-you/",
+"url": "https://mariestopes.org.et/about/our-commitment-to-you/",
+"type": "page"
+},
+{
+"path": "/about/outreach/",
+"url": "https://mariestopes.org.et/about/outreach/",
+"type": "page"
+},
+{
+"path": "/about/public-sector-strengthening/",
+"url": "https://mariestopes.org.et/about/public-sector-strengthening/",
+"type": "page"
+},
+{
+"path": "/about/social-marketing/",
+"url": "https://mariestopes.org.et/about/social-marketing/",
+"type": "page"
+},
+{
+"path": "/arada-premium-specialty-center/",
+"url": "https://mariestopes.org.et/arada-premium-specialty-center/",
+"type": "page"
+},
+{
+"path": "/book-an-appointment/",
+"url": "https://mariestopes.org.et/book-an-appointment/",
+"type": "page"
+},
+{
+"path": "/contact-us/",
+"url": "https://mariestopes.org.et/contact-us/",
+"type": "page"
+},
+{
+"path": "/find-us/",
+"url": "https://mariestopes.org.et/find-us/",
+"type": "page"
+},
+{
+"path": "/flame-condom/",
+"url": "https://mariestopes.org.et/flame-condom/",
+"type": "page"
+},
+{
+"path": "/for-professionals/",
+"url": "https://mariestopes.org.et/for-professionals/",
+"type": "page"
+},
+{
+"path": "/get-in-touch/",
+"url": "https://mariestopes.org.et/get-in-touch/",
+"type": "page"
+},
+{
+"path": "/help-advice/",
+"url": "https://mariestopes.org.et/help-advice/",
+"type": "page"
+},
+{
+"path": "/join-our-team/",
+"url": "https://mariestopes.org.et/join-our-team/",
+"type": "page"
+},
+{
+"path": "/page-not-found/",
+"url": "https://mariestopes.org.et/page-not-found/",
+"type": "page"
+},
+{
+"path": "/privacy-policy/",
+"url": "https://mariestopes.org.et/privacy-policy/",
+"type": "page"
+},
+{
+"path": "/services/",
+"url": "https://mariestopes.org.et/services/",
+"type": "page"
+},
+{
+"path": "/help-advice/do-i-have-a-sexually-transmitted-infection/",
+"url": "https://mariestopes.org.et/help-advice/do-i-have-a-sexually-transmitted-infection/",
+"type": "post"
+},
+{
+"path": "/help-advice/how-can-i-have-a-healthy-pregnancy/",
+"url": "https://mariestopes.org.et/help-advice/how-can-i-have-a-healthy-pregnancy/",
+"type": "post"
+},
+{
+"path": "/help-advice/how-can-i-spot-the-signs-of-cervical-cancer/",
+"url": "https://mariestopes.org.et/help-advice/how-can-i-spot-the-signs-of-cervical-cancer/",
+"type": "post"
+},
+{
+"path": "/help-advice/how-do-i-know-if-im-pregnant/",
+"url": "https://mariestopes.org.et/help-advice/how-do-i-know-if-im-pregnant/",
+"type": "post"
+},
+{
+"path": "/help-advice/how-your-body-changes-after-birth/",
+"url": "https://mariestopes.org.et/help-advice/how-your-body-changes-after-birth/",
+"type": "post"
+},
+{
+"path": "/help-advice/is-it-safe-to-have-sex-during-your-period/",
+"url": "https://mariestopes.org.et/help-advice/is-it-safe-to-have-sex-during-your-period/",
+"type": "post"
+},
+{
+"path": "/help-advice/is-my-vaginal-discharge-normal/",
+"url": "https://mariestopes.org.et/help-advice/is-my-vaginal-discharge-normal/",
+"type": "post"
+},
+{
+"path": "/help-advice/keeping-track-of-your-baby-s-development/",
+"url": "https://mariestopes.org.et/help-advice/keeping-track-of-your-baby-s-development/",
+"type": "post"
+},
+{
+"path": "/help-advice/video-what-you-need-to-know-about-menstruation/",
+"url": "https://mariestopes.org.et/help-advice/video-what-you-need-to-know-about-menstruation/",
+"type": "post"
+},
+{
+"path": "/help-advice/what-is-cervical-cancer-screening/",
+"url": "https://mariestopes.org.et/help-advice/what-is-cervical-cancer-screening/",
+"type": "post"
+},
+{
+"path": "/help-advice/when-can-i-have-sex-without-a-condom-with-my-boyfriend/",
+"url": "https://mariestopes.org.et/help-advice/when-can-i-have-sex-without-a-condom-with-my-boyfriend/",
+"type": "post"
+},
+{
+"path": "/help-advice/why-are-my-breasts-painful/",
+"url": "https://mariestopes.org.et/help-advice/why-are-my-breasts-painful/",
+"type": "post"
+},
+{
+"path": "/help-advice/why-have-my-periods-changed/",
+"url": "https://mariestopes.org.et/help-advice/why-have-my-periods-changed/",
+"type": "post"
+},
+{
+"path": "/services/child-health-services/",
+"url": "https://mariestopes.org.et/services/child-health-services/",
+"type": "service"
+},
+{
+"path": "/services/child-health-services/baby-health-check-ups/",
+"url": "https://mariestopes.org.et/services/child-health-services/baby-health-check-ups/",
+"type": "service"
+},
+{
+"path": "/services/contraception-and-family-planning/emergency-contraception/",
+"url": "https://mariestopes.org.et/services/contraception-and-family-planning/emergency-contraception/",
+"type": "service"
+},
+{
+"path": "/services/general-health-services/female-health-checks/",
+"url": "https://mariestopes.org.et/services/general-health-services/female-health-checks/",
+"type": "service"
+},
+{
+"path": "/services/maternity-services/antenatal-care/",
+"url": "https://mariestopes.org.et/services/maternity-services/antenatal-care/",
+"type": "service"
+},
+{
+"path": "/services/pregnancy-crisis-management-management-of-untended-pregnancy/abortion-aftercare/",
+"url": "https://mariestopes.org.et/services/pregnancy-crisis-management-management-of-untended-pregnancy/abortion-aftercare/",
+"type": "service"
+},
+{
+"path": "/services/services-for-men/male-circumcision/",
+"url": "https://mariestopes.org.et/services/services-for-men/male-circumcision/",
+"type": "service"
+},
+{
+"path": "/services/sexual-and-reproductive-health-services/cervical-cancer-screening/",
+"url": "https://mariestopes.org.et/services/sexual-and-reproductive-health-services/cervical-cancer-screening/",
+"type": "service"
+},
+{
+"path": "/find-us/service-delivery-locations/aayyoo-medium-clinic/",
+"url": "https://mariestopes.org.et/find-us/service-delivery-locations/aayyoo-medium-clinic/",
+"type": "clinic"
+},
+{
+"path": "/find-us/service-delivery-locations/adama-mch-center/",
+"url": "https://mariestopes.org.et/find-us/service-delivery-locations/adama-mch-center/",
+"type": "clinic"
+},
+{
+"path": "/help-advice/category/msi-talks/",
+"url": "https://mariestopes.org.et/help-advice/category/msi-talks/",
+"type": "taxonomy:category"
+},
+{
+"path": "/help-advice/tag/contraception-and-family-planning-img/",
+"url": "https://mariestopes.org.et/help-advice/tag/contraception-and-family-planning-img/",
+"type": "taxonomy:tag"
+},
+{
+"path": "/help-advice/service-groups/child-health-services/",
+"url": "https://mariestopes.org.et/help-advice/service-groups/child-health-services/",
+"type": "taxonomy:service_group"
+},
+{
+"path": "/clinic-type/bluestar-clinics/",
+"url": "https://mariestopes.org.et/clinic-type/bluestar-clinics/",
+"type": "taxonomy:clinic_type"
+}
+]

@@ -1,0 +1,533 @@
+{
+ "/": {
+  "stops": [
+   {
+    "tag": "DIV",
+    "text": "×\nThis website uses cookies\nTh",
+    "outline": "none 3px",
+    "shadow": true,
+    "visible": true
+   },
+   {
+    "tag": "DIV",
+    "text": "×",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Read more",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "DIV",
+    "text": "ACCEPT ALL",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "DIV",
+    "text": "DECLINE ALL",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   null,
+   {
+    "tag": "A",
+    "text": "Skip to content",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "FIND US",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "BOOK NOW",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "CHAT WITH US",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "About",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Services",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Help & Advice",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Previous",
+    "outline": "none 0px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "DIV",
+    "text": "Providing Trusted Women’s Heal",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "Next",
+    "outline": "none 0px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "1",
+    "outline": "none 0px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "MATERNITY SERVICES",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "SEXUAL REPRODUCTIVE HEALTH",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "PREGNANCY CRISIS MANAGEMENT",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "CONTRACEPTION AND FAMILY PLANN",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "CHILD HEALTH",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "GENERAL HEALTH",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "SERVICES FOR MEN",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   }
+  ],
+  "textNodes": 81,
+  "fails": 0,
+  "failSamples": [],
+  "minFont": 12
+ },
+ "/contact-us/": {
+  "stops": [
+   {
+    "tag": "DIV",
+    "text": "×\nThis website uses cookies\nTh",
+    "outline": "none 3px",
+    "shadow": true,
+    "visible": true
+   },
+   {
+    "tag": "DIV",
+    "text": "×",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Read more",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "DIV",
+    "text": "ACCEPT ALL",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "DIV",
+    "text": "DECLINE ALL",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   null,
+   {
+    "tag": "A",
+    "text": "Skip to content",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "FIND US",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "BOOK NOW",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "CHAT WITH US",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "About",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Services",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Help & Advice",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Home",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "SEND A TELEGRAM MESSAGE",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "FACEBOOK MESSAGE",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "BOOK AN APPOINTMENT",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "Services",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "Help & Advice",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "Find Us",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "For professionals",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "Contact Us",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "Maternity Services",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   }
+  ],
+  "textNodes": 60,
+  "fails": 0,
+  "failSamples": [],
+  "minFont": 12
+ },
+ "/find-us/": {
+  "stops": [
+   {
+    "tag": "DIV",
+    "text": "×\nThis website uses cookies\nTh",
+    "outline": "none 3px",
+    "shadow": true,
+    "visible": true
+   },
+   {
+    "tag": "DIV",
+    "text": "×",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Read more",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "DIV",
+    "text": "ACCEPT ALL",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "DIV",
+    "text": "DECLINE ALL",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   null,
+   {
+    "tag": "A",
+    "text": "Skip to content",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "FIND US",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "BOOK NOW",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "CHAT WITH US",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "About",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Services",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Help & Advice",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "SELECT",
+    "text": "Select Service\nChild health se",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "INPUT",
+    "text": "",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "NEAR ME",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "A",
+    "text": "Home",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": true
+   },
+   {
+    "tag": "BUTTON",
+    "text": "BOOK APPOINTMENT",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "BUTTON",
+    "text": "PLAN YOUR VISIT",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "Abortion aftercare",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "Pregnancy crisis counselling",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "Pregnancy test",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   },
+   {
+    "tag": "A",
+    "text": "Emergency contraception",
+    "outline": "none 3px",
+    "shadow": false,
+    "visible": false
+   }
+  ],
+  "textNodes": 187,
+  "fails": 0,
+  "failSamples": [],
+  "minFont": 10
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "concept/index.html"
+        ],
+        "createdAt": "2026-12-15T13:27:19.791Z",
+        "reason": "agent decided: measured .visit children inset 16px at 320-600px, 32px at 900px, 112px at 1440px, 352px at 1920px in Chromium; detector likely misreads max()/calc() padding. Scoped to this rule and file only."
+      }
+    ]
+  }
+}

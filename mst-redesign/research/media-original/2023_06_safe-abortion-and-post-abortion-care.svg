@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="80" height="80" viewBox="0 0 80 80">
+  <defs>
+    <path id="xqey67vj5a" d="M0 0H80V80H0z"></path>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <g>
+      <g>
+        <g transform="translate(-856 -382) translate(205 293) translate(651 89)">
+          <mask id="fvnovkn7ub" fill="#fff">
+            <use xlink:href="#xqey67vj5a"></use>
+          </mask>
+          <path fill="#0094DF" d="M56.452 36.843c-.227-.19-.557-.293-.887-.293h-9.478v-9.477c0-.698-.44-1.254-.985-1.254h-6.564c-.262 0-.511.135-.695.367-.19.226-.292.556-.292.887v9.477h-9.478c-.692 0-1.254.443-1.254.988v6.564c0 .265.128.511.36.701.245.18.556.284.894.284h9.478v9.479c0 .69.443 1.253.987 1.253h6.564c.265 0 .51-.128.7-.36.18-.244.285-.557.285-.893v-9.479h9.478c.697 0 1.254-.44 1.254-.985v-6.564c0-.261-.135-.512-.367-.695" mask="url(#fvnovkn7ub)"></path>
+          <path fill="#6FC4ED" d="M66 67H39.5C24.888 67 13 55.112 13 40.5S24.888 14 39.5 14H66v53zm8 5.785V9.317h-.019C73.981 6.988 71.665 7 71.665 7H40C21.252 7 6 22.253 6 41s15.252 34 34 34h31.717c2.008-.018 2.253-1.773 2.283-2.215z" mask="url(#fvnovkn7ub)"></path>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

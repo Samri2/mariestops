@@ -1,0 +1,54 @@
+/* Content pages, archives and Kadence overrides for the child theme. Tokens: tokens.css */
+body{background:var(--ground);color:var(--ink);font:400 var(--step-0)/var(--lh-body) var(--font-body)}
+.page-head,.next-steps,.clinics{padding:var(--s-6) var(--s-4) var(--s-4)}
+.page-head h1{font-size:var(--step-4);max-width:var(--measure)}
+.page-head time{display:block;margin-top:var(--s-2);color:var(--ink-2);font-size:var(--step--1)}
+.entry{padding:0 var(--s-4) var(--s-7);max-width:80rem;margin:0 auto}
+.entry>*{max-width:var(--measure)}
+.entry>.alignwide,.entry>.wp-block-columns,.entry>.wp-block-gallery,.entry>figure.wp-block-table{max-width:none}
+.entry h2{font-size:var(--step-3);margin:var(--s-7) 0 var(--s-3)}
+.entry h3{font-size:var(--step-2);margin:var(--s-6) 0 var(--s-2)}
+.entry h4{font-size:var(--step-1);margin:var(--s-5) 0 var(--s-2);color:var(--blue)}
+.entry p,.entry ul,.entry ol{margin:0 0 var(--s-4)}
+.entry ul{list-style:disc;padding-left:1.25em}.entry ol{padding-left:1.4em}
+.entry li{margin-bottom:var(--s-2)}
+.entry a{color:var(--cyan-text)}
+.entry img,.entry video{max-width:100%;height:auto;border-radius:var(--radius)}
+.entry figure{margin:var(--s-5) 0}
+.entry figcaption{font-size:var(--step--1);color:var(--ink-2)}
+.entry blockquote{margin:var(--s-5) 0;padding:var(--s-4) 0;color:var(--blue);font-size:var(--step-1)}
+.entry blockquote::before{content:"";display:block;height:12px;margin-bottom:var(--s-3);background:var(--tilet) repeat-x}
+.entry table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}
+.entry th,.entry td{border-bottom:1px solid var(--wash-2);padding:var(--s-2) var(--s-3);text-align:left}
+.entry .wp-block-columns{display:grid;gap:var(--s-5)}
+.entry .wp-block-button__link{display:inline-flex;align-items:center;min-height:var(--tap);padding:var(--s-3) var(--s-5);border-radius:var(--radius);background:var(--blue);color:#fff;font-weight:600;text-decoration:none}
+.entry details{border-bottom:1px solid var(--wash-2);padding:var(--s-2) 0}.entry summary{cursor:pointer;min-height:var(--tap);display:flex;align-items:center;font-weight:600;color:var(--blue)}
+.entry form{display:grid;gap:var(--s-4);max-width:34rem}
+.entry label{font-weight:600;color:var(--blue);display:block;margin-bottom:var(--s-2)}
+.entry input[type=text],.entry input[type=email],.entry input[type=tel],.entry textarea,.entry select{width:100%;min-height:var(--tap);padding:var(--s-2) var(--s-3);border:2px solid var(--field-border);border-radius:var(--radius);background:#fff;font:inherit;color:var(--ink)}
+.entry input[type=submit],.entry button[type=submit]{min-height:var(--tap);padding:var(--s-3) var(--s-5);border:0;border-radius:var(--radius);background:var(--blue);color:#fff;font:600 var(--step-0) var(--font-body)}
+.entry [disabled]{opacity:.55}
+.placeholder,.entry .placeholder{font-size:var(--step--1);color:var(--ink-2);border:1px dashed var(--ink-2);border-radius:var(--radius);padding:var(--s-3);background:var(--ground)}
+.next-steps .actions{max-width:var(--measure)}
+.clinic-list{display:grid;gap:var(--s-5);max-width:none}
+.clinic-list li{border-bottom:1px solid var(--wash-2);padding-bottom:var(--s-5)}
+.clinic-list h3{font-size:var(--step-1);margin-bottom:var(--s-2)}.clinic-list h3 a{color:var(--blue)}
+.clinic-list p{margin-bottom:var(--s-3);max-width:var(--measure);color:var(--ink-2)}
+.term-links{display:flex;flex-wrap:wrap;gap:var(--s-3);margin:var(--s-4) 0}
+.term-links a{display:inline-flex;align-items:center;min-height:var(--tap);padding:0 var(--s-4);border:2px solid var(--blue);border-radius:var(--radius);color:var(--blue);font-weight:600;text-decoration:none}
+.advice .term-links{margin-top:var(--s-6)}
+.advice h2{margin-bottom:var(--s-5)}
+@media (min-width:56rem){
+  .page-head,.next-steps,.clinics{max-width:80rem;margin-left:auto;margin-right:auto;padding-left:var(--s-6);padding-right:var(--s-6)}
+  .entry{padding-left:var(--s-6);padding-right:var(--s-6)}
+  .entry .wp-block-columns{grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+  .clinic-list{grid-template-columns:1fr 1fr;column-gap:var(--s-8)}
+  main>section.services,main>section.advice{padding-top:var(--s-6)}
+}
+
+/* Kadence draws a left border on blockquote; the tilet band replaces it. */
+blockquote,.voices blockquote,.entry blockquote{border:0;padding-left:0;margin-left:0;background:none}
+
+.service-list.plain a{grid-template-columns:1fr 1.5rem;min-height:var(--tap);padding:var(--s-4) 0}
+.voices .quotes figure+figure{border-top:1px solid var(--wash-2);padding-top:var(--s-5);margin-top:var(--s-5)}
+.voices .quotes blockquote::before{display:none}.voices .quotes blockquote{padding:0 0 var(--s-2)}

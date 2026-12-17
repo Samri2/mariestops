@@ -1,0 +1,163 @@
+path,type,title,template,fit,screenshotted
+/find-us/service-delivery-locations/aayyoo-medium-clinic/,clinic,AAYYOO Medium Clinic,services,closest (clinic block pattern),yes
+/find-us/service-delivery-locations/abenezer-medium-clinic/,clinic,Abenezer Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/abi-medium-clinic/,clinic,Abi Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/abinet-medium-clinic/,clinic,Abinet Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/adama-mch-center/,clinic,Adama MCH Center,services,closest (clinic block pattern),yes
+/find-us/service-delivery-locations/addis-ketema-bemonc-center/,clinic,Addis Ketema BemONC Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/addis-medium-clinic/,clinic,Addis Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/adishiwot-medium-clinic/,clinic,AdisHiwot Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/adole-central-medium-clinic/,clinic,Adole Central Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/alemneh-primary-clinic/,clinic,Alemneh Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/ananiya-medium-clinic/,clinic,Ananiya Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/arada-mch-center/,clinic,Arada MCH Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/arsema-medium-clinic/,clinic,Arsema Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/assela-srh-center/,clinic,Assela BemONC Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/bahirdar-mch-center/,clinic,Bahirdar MCH Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/befekadu-primary-clinic/,clinic,Befekadu Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/bekele-primary-clinic/,clinic,Bekele Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/bezabih-medium-clinic/,clinic,Bezabih Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/bishoftu-srh-center/,clinic,Bishoftu SRH Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/debre-birhan-srh-center/,clinic,Debre Birhan SRH Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/debre-markos-srh-center/,clinic,Debre Markos BemONC Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/dessie-bemonc-center/,clinic,Dessie BemONC Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/dire-dawa-srh-center/,clinic,Dire Dawa SRH Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/eftu-primary-clinic/,clinic,Eftu Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/enyew-selam-medium-clinic/,clinic,Enyew Selam Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/family-medium-clinic/,clinic,Family Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/felena-primary-clinic/,clinic,Felena Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/fenet-medium-clinic/,clinic,Fenet Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/feye-medium-clinic/,clinic,Feye Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/feyessa-medium-clinic/,clinic,Feyessa Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/furi-srh-center/,clinic,Furi SRH Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/g-kirstose-primary-clinic/,clinic,G/kirstose Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/getachew-primary-clinic/,clinic,Getachew Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/gotera-mch-center/,clinic,Gotera MCH Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/hawassa-srh-center/,clinic,Hawassa SRH Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/hawi-medium-clinic/,clinic,Hawi Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/hiwot-medium-clinic/,clinic,Hiwot Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/hora-medium-clinic/,clinic,Hora Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/jarma-abbo-medium-clinic/,clinic,Jarma Abbo Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/jimma-srh-center/,clinic,Jimma SRH Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/kas-tole-medium-clinic/,clinic,Kas Tole Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/kegna-medium-clinic/,clinic,Kegna Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/kelifa-primary-clinic/,clinic,Kelifa Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/kidanemihret-medium-clinic/,clinic,Kidanemihret Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/kidus-medium-clinic/,clinic,Kidus Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/lemlem-primary-clinic/,clinic,Lemlem Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/megenagna-bemonc-center/,clinic,Megenagna BemONC Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/mekele-srh-center/,clinic,Mekele SRH Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/mesfin-primary-clinic/,clinic,Mesfin Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/mihiret-medium-clinic/,clinic,Mihiret Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/muhammed-nuru-primary-clinic/,clinic,Muhammed Nuru Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/nekemte-srh-center/,clinic,Nekemte SRH Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/oda-medium-clinic/,clinic,ODA Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/oda-negiya-primary-clinic/,clinic,ODA Negiya Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/selam-medium-clinic/,clinic,Selam Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/selam-primary-clinic/,clinic,Selam Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/semera-medium-clinic/,clinic,Semera Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/shalom-primary-clinic/,clinic,Shalom Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/shashemene-bemonc-center/,clinic,Shashemene BemONC Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/soddo-srh-center/,clinic,Soddo SRH Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/sr-kirkose-medium-clinic/,clinic,Sr. Kirkose Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/st-george-medium-clinic/,clinic,St. George Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/st-michael-medium-clinic/,clinic,St. Michael Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/tadesse-medium-clinic/,clinic,Tadesse Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/talita-medium-clinic/,clinic,Talita Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/torhayloch-srh-center/,clinic,Torhayloch SRH Center,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/universe-medium-clinic/,clinic,Universe Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/yanet-medium-clinic/,clinic,Yanet Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/yordanos-medium-clinic/,clinic,Yordanos Medium Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/find-us/service-delivery-locations/za-arsema-primary-clinic/,clinic,Za-arsema Primary Clinic,services,closest (clinic block pattern),no (CPT sample only)
+/,page,Homepage,home,exact,yes
+/about/,page,About,article,closest (content page variant),yes
+/about/about-marie-stopes-ethiopia/,page,About Marie Stopes Ethiopia,article,closest (content page variant),yes
+/about/bluestar-clinics/,page,Private Sector Engagement,article,closest (content page variant),yes
+/about/our-centres/,page,Our centres,article,closest (content page variant),yes
+/about/our-commitment-to-you/,page,Our commitment to you,article,closest (content page variant),yes
+/about/outreach/,page,Outreach clinics,article,closest (content page variant),yes
+/about/public-sector-strengthening/,page,Public Sector Strengthening,article,closest (content page variant),yes
+/about/social-marketing/,page,Social marketing,article,closest (content page variant),yes
+/arada-premium-specialty-center/,page,Arada Premium Women and Children Specialty Center,article,closest (content page variant),yes
+/book-an-appointment/,page,Book an appointment,contact,exact,yes
+/contact-us/,page,Contact us,contact,exact,yes
+/find-us/,page,Find us,services,closest (clinic block pattern),yes
+/flame-condom/,page,Flame Condom,article,closest (content page variant),yes
+/for-professionals/,page,For professionals,article,closest (content page variant),yes
+/get-in-touch/,page,Get in touch,contact,exact,yes
+/help-advice/,page,Help and advice,help-advice,exact,yes
+/join-our-team/,page,Join our team,article,closest (content page variant),yes
+/page-not-found/,page,Page not found,article,closest (content page variant),yes
+/privacy-policy/,page,Privacy Policy,article,closest (content page variant),yes
+/services/,page,Services,services,exact,yes
+/help-advice/do-i-have-a-sexually-transmitted-infection/,post,Do I have a sexually transmitted infection?,article,exact,yes
+/help-advice/how-can-i-have-a-healthy-pregnancy/,post,How can I have a healthy pregnancy?,article,exact,yes
+/help-advice/how-can-i-spot-the-signs-of-cervical-cancer/,post,How can I spot the signs of cervical cancer?,article,exact,yes
+/help-advice/how-do-i-know-if-im-pregnant/,post,How do I know if I’m pregnant?,article,exact,yes
+/help-advice/how-your-body-changes-after-birth/,post,How your body changes after birth,article,exact,yes
+/help-advice/is-it-safe-to-have-sex-during-your-period/,post,Is It Safe to Have Sex During Your Period?,article,exact,yes
+/help-advice/is-my-vaginal-discharge-normal/,post,Is my vaginal discharge normal?,article,exact,yes
+/help-advice/keeping-track-of-your-baby-s-development/,post,Keeping track of your baby’s development,article,exact,yes
+/help-advice/video-what-you-need-to-know-about-menstruation/,post,What you need to know about menstruation,article,exact,yes
+/help-advice/what-is-cervical-cancer-screening/,post,What is cervical cancer screening?,article,exact,yes
+/help-advice/when-can-i-have-sex-without-a-condom-with-my-boyfriend/,post,When can I have sex without a condom with my boyfriend?,article,exact,yes
+/help-advice/why-are-my-breasts-painful/,post,Why are my breasts painful?,article,exact,yes
+/help-advice/why-have-my-periods-changed/,post,Why have my periods changed?,article,exact,yes
+/services/child-health-services/,service,Child health services,services,exact,yes
+/services/child-health-services/baby-health-check-ups/,service,Baby health check-ups,services,exact,yes
+/services/child-health-services/neonatal-care/,service,Neonatal care,services,exact,no (CPT sample only)
+/services/child-health-services/vaccination/,service,Vaccination,services,exact,no (CPT sample only)
+/services/contraception-and-family-planning/,service,Contraception and family planning,services,exact,no (CPT sample only)
+/services/contraception-and-family-planning/emergency-contraception/,service,Emergency contraception,services,exact,yes
+/services/contraception-and-family-planning/female-condom/,service,Female condom,services,exact,no (CPT sample only)
+/services/contraception-and-family-planning/implant/,service,Implant,services,exact,no (CPT sample only)
+/services/contraception-and-family-planning/injectable/,service,Injectable,services,exact,no (CPT sample only)
+/services/contraception-and-family-planning/intrauterine-device-iud/,service,Intrauterine device (IUD),services,exact,no (CPT sample only)
+/services/contraception-and-family-planning/iud-removal/,service,IUD removal,services,exact,no (CPT sample only)
+/services/contraception-and-family-planning/male-condom/,service,Male condom,services,exact,no (CPT sample only)
+/services/contraception-and-family-planning/oral-contraceptive-pill/,service,Oral contraceptive pill,services,exact,no (CPT sample only)
+/services/contraception-and-family-planning/tubal-ligation/,service,Tubal ligation,services,exact,no (CPT sample only)
+/services/contraception-and-family-planning/vasectomy/,service,Vasectomy,services,exact,no (CPT sample only)
+/services/general-health-services/,service,General Health Services,services,exact,no (CPT sample only)
+/services/general-health-services/female-health-checks/,service,Female health checks,services,exact,yes
+/services/general-health-services/general-health-consultation/,service,General health,services,exact,no (CPT sample only)
+/services/general-health-services/immunizations/,service,Immunizations,services,exact,no (CPT sample only)
+/services/general-health-services/lab-services/,service,Lab services,services,exact,no (CPT sample only)
+/services/long-term-methods/,service,Long-term methods,services,exact,no (CPT sample only)
+/services/maternity-services/,service,Maternity services,services,exact,no (CPT sample only)
+/services/maternity-services/antenatal-care/,service,Antenatal Care,services,exact,yes
+/services/maternity-services/labour-and-delivery-care/,service,Labour and delivery care,services,exact,no (CPT sample only)
+/services/maternity-services/postnatal-care/,service,Postnatal care,services,exact,no (CPT sample only)
+/services/pregnancy-crisis-management-management-of-untended-pregnancy/,service,Pregnancy crisis management,services,exact,no (CPT sample only)
+/services/pregnancy-crisis-management-management-of-untended-pregnancy/abortion-aftercare/,service,Abortion aftercare,services,exact,yes
+/services/pregnancy-crisis-management-management-of-untended-pregnancy/pregnancy-crisis-counselling-what-to-expect/,service,Pregnancy crisis counselling –  What to expect,services,exact,no (CPT sample only)
+/services/pregnancy-crisis-management-management-of-untended-pregnancy/pregnancy-crisis-counselling/,service,Pregnancy crisis counselling,services,exact,no (CPT sample only)
+/services/pregnancy-crisis-management-management-of-untended-pregnancy/pregnancy-test/,service,Pregnancy test,services,exact,no (CPT sample only)
+/services/services-for-men/,service,Services for Men,services,exact,no (CPT sample only)
+/services/services-for-men/male-circumcision/,service,Male circumcision,services,exact,yes
+/services/services-for-men/sti-testing/,service,STI Testing,services,exact,no (CPT sample only)
+/services/sexual-and-reproductive-health-services/,service,Sexual and Reproductive Health,services,exact,no (CPT sample only)
+/services/sexual-and-reproductive-health-services/cervical-cancer-screening/,service,Cervical Cancer Screening,services,exact,yes
+/services/sexual-and-reproductive-health-services/ultrasounding/,service,Ultrasound Scan,services,exact,no (CPT sample only)
+/services/short-term-methods/,service,Short-term methods,services,exact,no (CPT sample only)
+/help-advice/category/msi-talks/,taxonomy:category,MSI talks,help-advice,exact,yes
+/help-advice/category/news/,taxonomy:category,News,help-advice,exact,no
+/help-advice/category/stories/,taxonomy:category,Stories,help-advice,exact,no
+/help-advice/category/uncategorized/,taxonomy:category,Uncategorized,help-advice,exact,no
+/clinic-type/bluestar-clinics/,taxonomy:clinic_type,BlueStar Clinics,services,closest (clinic block pattern),yes
+/clinic-type/msie-centers/,taxonomy:clinic_type,MSIE Centers,services,closest (clinic block pattern),no
+/help-advice/service-groups/child-health-services/,taxonomy:service_group,Child health services,services,closest,yes
+/help-advice/service-groups/contraception-and-family-planning/,taxonomy:service_group,Contraception and family planning,services,closest,no
+/help-advice/service-groups/general-health-services/,taxonomy:service_group,General health services,services,closest,no
+/help-advice/service-groups/maternity-services/,taxonomy:service_group,Maternal and child health services,services,closest,no
+/help-advice/service-groups/msi-ethiopia-cpd-center/,taxonomy:service_group,MSI Ethiopia CPD center,services,closest,no
+/help-advice/service-groups/pregnancy-crisis-management-management-of-untended-pregnancy/,taxonomy:service_group,Pregnancy crisis management,services,closest,no
+/help-advice/service-groups/services-for-men/,taxonomy:service_group,Services for men,services,closest,no
+/help-advice/service-groups/sexual-and-reproductive-health-services/,taxonomy:service_group,Sexual and reproductive health services,services,closest,no
+/help-advice/tag/contraception-and-family-planning-img/,taxonomy:tag,Contraception and family planning,help-advice,exact,yes
+/help-advice/tag/menstrual-cycle/,taxonomy:tag,menstrual cycle,help-advice,exact,no
+/help-advice/tag/period-sex/,taxonomy:tag,period sex,help-advice,exact,no
+/help-advice/tag/qa/,taxonomy:tag,Q&A,help-advice,exact,no
+/help-advice/tag/reproductive-health/,taxonomy:tag,Reproductive health,help-advice,exact,no
+/help-advice/tag/sexual-health/,taxonomy:tag,sexual health,help-advice,exact,no
+/help-advice/tag/stories/,taxonomy:tag,Stories,help-advice,exact,no

@@ -1,0 +1,29 @@
+HTTP/2 200 
+date: Tue, 15 Dec 2026 13:37:07 GMT
+content-type: application/json; charset=UTF-8
+server: cloudflare
+vary: Accept-Encoding
+vary: Accept-Encoding,Cookie
+x-robots-tag: noindex
+link: <https://mariestopes.org.et/wp-json/wp/v2/clinics?per_page=1&page=2>; rel="next"
+x-content-type-options: nosniff
+access-control-expose-headers: X-WP-Total, X-WP-TotalPages, Link
+access-control-allow-headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type
+x-wp-total: 70
+x-wp-totalpages: 70
+allow: GET
+x-powered-by: WP Engine
+x-cacheable: SHORT
+cache-control: max-age=600, stale-if-error=86400
+x-cache: MISS
+x-cache-group: normal
+last-modified: Tue, 15 Dec 2026 13:37:07 GMT
+cf-cache-status: MISS
+set-cookie: __cf_bm=XAVIW9qL6Z_oLUFUxum_MqnNA_HywlrjGLGJvZYbdWQ-1797341826.3540325-1.0.1.1-3nm0ilu3aHGZOTNB7ZDTrM6zIqR2LDHhANjwfrrEU3zRgsVvPnvVGuVPs6CJNOuRQnsa9fgQ7snKjayFh7vjvo.HXKXSL_Znieeug13i3oU9UTT1Dc.6ODEAUkX_yNzv; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=mariestopes.org.et; Expires=Tue, 15 Dec 2026 14:07:07 GMT
+referrer-policy: origin
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+cf-ray: a6a5d74eb9dea644-MRS
+alt-svc: h3=":443"; ma=86400
+

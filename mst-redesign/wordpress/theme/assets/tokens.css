@@ -1,0 +1,39 @@
+/* Marie Stopes Ethiopia: design proposal tokens. Self-hosted fonts only; no third-party requests. */
+@font-face{font-family:"Atkinson Hyperlegible Next";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/atkinson-hyperlegible-next-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-weight:600;font-style:normal;font-display:swap;src:url(fonts/atkinson-hyperlegible-next-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-weight:700;font-style:normal;font-display:swap;src:url(fonts/atkinson-hyperlegible-next-latin-700-normal.woff2) format("woff2")}
+/* Ethiopic block only; the browser downloads these only when Amharic text is on the page. */
+@font-face{font-family:"Noto Sans Ethiopic";font-weight:400;font-display:swap;unicode-range:U+1200-139F,U+2D80-2DDF,U+AB00-AB2F;src:url(fonts/noto-sans-ethiopic-ethiopic-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Noto Sans Ethiopic";font-weight:700;font-display:swap;unicode-range:U+1200-139F,U+2D80-2DDF,U+AB00-AB2F;src:url(fonts/noto-sans-ethiopic-ethiopic-700-normal.woff2) format("woff2")}
+
+:root{
+  /* Color: roles, sampled from the live theme presets and logo (#0098e0). Ratios are in DESIGN-SYSTEM.md. */
+  --ground:#FAFCFE;        /* netela: cotton white tinted toward brand blue */
+  --wash:#EBF3FB;          /* live "background-blue" */
+  --wash-2:#D6E7F7;        /* live "brand-light-blue" */
+  --ink:#1A1A1A;           /* live "black" */
+  --ink-2:#4A4A4A;         /* live "dark-grey-2" */
+  --blue:#283573;          /* live "dark-blue": text, buttons, footer */
+  --blue-deep:#1D2757;     /* hover and footer ground */
+  --cyan:#009DE0;          /* logo cyan: threads, fills, never text on light */
+  --cyan-text:#00679A;     /* derived for text and links on light grounds */
+  --magenta:#BF006A;       /* live "magenta": thread and small accents, text-safe on light */
+  --field-border:#595959;  /* 6.8:1; form controls need 3:1 against ground */
+
+  /* Type */
+  --font-body:"Atkinson Hyperlegible Next","Noto Sans Ethiopic",system-ui,sans-serif;
+  --step--1:.875rem;                                   /* 14px: dates, notes */
+  --step-0:1.125rem;                                   /* 18px: body */
+  --step-1:1.3125rem;                                  /* 21px: lead, card titles */
+  --step-2:clamp(1.5rem,1.25rem + 1vw,1.875rem);       /* h3 */
+  --step-3:clamp(1.75rem,1.4rem + 1.6vw,2.5rem);       /* h2 */
+  --step-4:clamp(2rem,1.5rem + 2.4vw,3.25rem);         /* h1 */
+  --lh-body:1.6; --lh-body-am:1.8; --lh-head:1.2; --measure:66ch;
+
+  /* Space: 4px base */
+  --s-1:.25rem; --s-2:.5rem; --s-3:.75rem; --s-4:1rem; --s-5:1.5rem; --s-6:2rem; --s-7:3rem; --s-8:4rem; --s-9:6rem;
+  --tap:3rem;              /* 48px, above the 44px minimum */
+  --radius:6px;
+  --shadow-bar:0 -2px 12px rgb(26 26 26 / .14);
+  --tilet:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12'%3E%3Crect width='24' height='2' fill='%23BF006A'/%3E%3Crect y='10' width='24' height='2' fill='%23BF006A'/%3E%3Crect y='3' width='24' height='1' fill='%23283573'/%3E%3Crect y='8' width='24' height='1' fill='%23283573'/%3E%3Cpath d='M12 2.5 16.5 6 12 9.5 7.5 6Z' fill='%23009DE0'/%3E%3C/svg%3E");
+}

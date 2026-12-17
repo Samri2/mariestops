@@ -1,0 +1,29 @@
+HTTP/2 200 
+date: Tue, 15 Dec 2026 13:39:17 GMT
+content-type: application/json; charset=UTF-8
+server: cloudflare
+vary: Accept-Encoding
+vary: Accept-Encoding,Cookie
+x-robots-tag: noindex
+link: <https://mariestopes.org.et/wp-json/>; rel="https://api.w.org/"
+x-content-type-options: nosniff
+access-control-expose-headers: X-WP-Total, X-WP-TotalPages, Link
+access-control-allow-headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type
+x-wp-total: 13
+x-wp-totalpages: 1
+allow: GET
+x-powered-by: WP Engine
+x-cacheable: SHORT
+cache-control: max-age=600, stale-if-error=86400
+x-cache: MISS
+x-cache-group: normal
+last-modified: Tue, 15 Dec 2026 13:39:17 GMT
+cf-cache-status: MISS
+set-cookie: __cf_bm=fAaYCyd.SUmRlSmuBrijwCCX1e4mBjuG4DsL2xX3Gno-1797341956.4165828-1.0.1.1-NNZHnZMb06LTkbMIOowFdUelRK1YheSeHk9Hq2XdPMoTsoIqa07WQhkgqO1.Ql0B_GYx8tzS.oC5PcyHXSO88PMZyku42vqTzObBMQr6JOjq8N79SY4Idb0K07ykY_Pq; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=mariestopes.org.et; Expires=Tue, 15 Dec 2026 14:09:17 GMT
+referrer-policy: origin
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+cf-ray: a6a5da7b9e65a644-MRS
+alt-svc: h3=":443"; ma=86400
+

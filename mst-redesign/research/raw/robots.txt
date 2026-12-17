@@ -1,0 +1,8 @@
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Allow: /
+
+Sitemap: https://msiprod.flipside-staging.com/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK
